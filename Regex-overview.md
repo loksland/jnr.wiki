@@ -1,6 +1,13 @@
 
 
 ### Each sweep
+Finds lowest `each as` tags, ignoring those containing `if` or other `each` statements.
+``` node
+const regex = /\{\{each ([^\{\{\}\}]+) as ([^\{\{\}\} ]*)\}\}((?:(?!\{\{each)(?!\{\{if).|[
+])*?)\{\{\/each\}\}
+```
+https://regex101.com/r/nKZQN4/5
+
 
 ### If sweep
 Finds lowest level if/else tags, ignoring those containing `each` or other `if` statements.

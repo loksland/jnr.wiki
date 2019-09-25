@@ -1,4 +1,7 @@
+### Overview 
 
+- Sweeps and repeats until no change is made.
+- Resolves simplest expressions each iteration.
 
 ### Each sweep
 Finds lowest `each as` tags, ignoring those containing `if` or other `each` statements.

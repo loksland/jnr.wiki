@@ -6,7 +6,7 @@
 
 
 ### Each sweep
-Finds lowest `each as` tags, ignoring those containing `if` or other `each` statements.
+Finds lowest `each as` tags, ignoring those containing other logic blocks.
 ``` node
 const regex = /\{\{each ([^\{\{\}\}]+) as ([^\{\{\}\} ]*)\}\}((?:(?!\{\{each)(?!\{\{if).|[
 ])*?)\{\{\/each\}\}
@@ -15,7 +15,7 @@ https://regex101.com/r/nKZQN4/5
 
 
 ### If sweep
-Finds lowest level if/else tags, ignoring those containing `each` or other `if` statements.
+Finds lowest level if/else tags, ignoring those containing other logic blocks.
 ``` node
 const regex = /\{\{if ([^\{\{\}\}]+)\}\}((?:(?!\{\{each)(?!\{\{if).|[
 ])*?)(?:\{\{else\}\}((?:(?!\{\{each)(?!\{\{if).|[
@@ -24,4 +24,10 @@ const regex = /\{\{if ([^\{\{\}\}]+)\}\}((?:(?!\{\{each)(?!\{\{if).|[
 https://regex101.com/r/nKZQN4/3
 
 
-
+### Set var capture block
+Finds lowest level `set=...(filters)` tags, ignoring those containing other logic blocks.
+``` node
+const regex = /\{\{set ([^\{\{\}\}]+)\=\.\.\.([^\{\{\}\} ]*)\}\}((?:(?!\{\{each)(?!\{\{if)(?!\{\{set).|[
+])*?)\{\{\/set\}\}/gim;
+```
+https://regex101.com/r/Re1pay/7

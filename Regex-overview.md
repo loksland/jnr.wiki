@@ -2,7 +2,7 @@
 
 - Sweeps and repeats until no change is made.
 - Resolves simplest expressions each iteration.
-- `each` and `if` logic blocks are only attempted once their containing content has resolved to simple tags.
+- `each`,`if`,`set` logic blocks are only identified and attempted once their containing content has resolved to simple tags.
 
 
 ### Each sweep

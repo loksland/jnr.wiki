@@ -3,6 +3,7 @@
 - Sweeps and repeats until no change is made.
 - Resolves simplest expressions each iteration.
 - `each`,`if`,`set` logic blocks are only identified and attempted once their containing content has resolved to simple tags.
+- `each`,`if`,`set` logic blocks will not resolve if they contain themselves or others.
 
 
 ### Each sweep

@@ -6,6 +6,7 @@
 - Simple tags will not be processed until all logic blocks are detected and resolved because:
   - In the case of an `each` loop they may contain contextual props set by the loop
   - In the case of an `if` they may contain conditional content that is not ever required / rendered.
+  - In the case of a `set`, simple tags may refer to a prop that is defined by this call.
 
 ### Each sweep
 Finds lowest `each as` tags, ignoring those containing other logic blocks.

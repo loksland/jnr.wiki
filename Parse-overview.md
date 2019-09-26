@@ -1,10 +1,11 @@
 ### Overview 
 
 - Sweeps and repeats until no change is made.
-- Resolves simplest expressions each iteration.
-- `each`,`if`,`set` logic blocks are only identified and attempted once their containing content has resolved to simple tags.
 - `each`,`if`,`set` logic blocks will not resolve if they contain themselves or others.
-
+- `each`,`if`,`set` logic blocks are only identified and attempted once their containing content has resolved to simple tags.
+- Simple tags will not be processed until all logic blocks are detected and resolved because:
+  - In the case of an each loop they may contain contextual props set by the loop
+  - In the case of an if they may contain conditional content that is not ever required / rendered.
 
 ### Each sweep
 Finds lowest `each as` tags, ignoring those containing other logic blocks.

@@ -9,4 +9,4 @@
   - In the case of a `set`, simple tags may refer to a prop that is defined by this call.
 
 ### 2) Expression parse 
-- Expressions are parsed in order. Logic blocks themselves are parsed as well.
+- Expressions are parsed in order. Logic blocks are parsed as expressions themselves.
